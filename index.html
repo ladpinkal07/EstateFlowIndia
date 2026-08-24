@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EstateFlow India — Discover ultra-luxury residences, sea-facing penthouses, and bespoke villas across Mumbai, Bengaluru, Delhi NCR, Goa, and Hyderabad.">
+  <title>EstateFlow India | Ultra-Luxury Real Estate & Designer Homes</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       COMPONENT: Header / Navigation
+       ============================================================ -->
+  <header id="header" class="site-header">
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#hero">
+          <span class="brand-mark"><i class="bi bi-building"></i></span>
+          <span class="brand-text-wrap">
+            <span class="brand-text">EstateFlow</span>
+            <span class="brand-subtext">India Luxury</span>
+          </span>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#properties">Properties</a></li>
+            <li class="nav-item"><a class="nav-link" href="#stats">Legacy</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-3">
+            <a href="tel:+919999988888" class="d-none d-xl-flex align-items-center gap-2 text-white fw-semibold text-decoration-none">
+              <i class="bi bi-telephone-outbound text-accent"></i>
+              <span class="fs-7">+91 99999 88888</span>
+            </a>
+            <a href="#contact" class="btn btn-primary btn-contact">
+              <i class="bi bi-calendar-event me-1"></i> Book Private Tour
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         COMPONENT: Hero Section
+         ============================================================ -->
+    <section id="hero" class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="row align-items-center min-vh-75">
+          <div class="col-lg-8">
+            <div class="hero-eyebrow animate-on-load" data-delay="0">
+              <i class="bi bi-award-fill"></i> India's Premier Luxury Real Estate
+            </div>
+            <h1 class="hero-title animate-on-load" data-delay="1">
+              Discover India's Most <span class="text-gradient-gold">Exclusive</span> Luxury Residences
+            </h1>
+            <p class="hero-subtitle animate-on-load" data-delay="2">
+              Curated penthouses, sea-facing estates, and private pool villas across Mumbai, Bengaluru, Delhi NCR, Goa, and Hyderabad.
+            </p>
+
+            <!-- Luxury Property Search Widget -->
+            <div class="search-box-wrap animate-on-load" data-delay="3">
+              <div class="search-tabs">
+                <button type="button" class="search-tab-btn active" data-tab="all">All Properties</button>
+                <button type="button" class="search-tab-btn" data-tab="buy">Buy</button>
+                <button type="button" class="search-tab-btn" data-tab="rent">Rent</button>
+              </div>
+              <div class="search-box">
+                <form id="heroSearchForm" class="search-form">
+                  <div class="row g-2 g-lg-3 align-items-end">
+                    <div class="col-lg-3 col-md-6 col-12">
+                      <label class="form-label" for="searchLocation">City / Region</label>
+                      <div class="search-input-group">
+                        <i class="bi bi-geo-alt"></i>
+                        <select id="searchLocation" class="form-select">
+                          <option value="">All Indian Cities</option>
+                          <option value="Mumbai">Mumbai (MMR)</option>
+                          <option value="Bengaluru">Bengaluru</option>
+                          <option value="Delhi NCR">Delhi NCR</option>
+                          <option value="Goa">Goa</option>
+                          <option value="Hyderabad">Hyderabad</option>
+                          <option value="Pune">Pune</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                      <label class="form-label" for="searchType">Property Type</label>
+                      <div class="search-input-group">
+                        <i class="bi bi-house-door"></i>
+                        <select id="searchType" class="form-select">
+                          <option value="">All Categories</option>
+                          <option value="Penthouse">Penthouse</option>
+                          <option value="Villa">Luxury Villa</option>
+                          <option value="Apartment">Apartment</option>
+                          <option value="Sky Bungalow">Sky Bungalow</option>
+                          <option value="Designer House">Designer House</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                      <label class="form-label" for="searchPrice">Budget (INR ₹)</label>
+                      <div class="search-input-group">
+                        <i class="bi bi-currency-rupee"></i>
+                        <select id="searchPrice" class="form-select">
+                          <option value="">Max Budget</option>
+                          <option value="50000000">Up to ₹ 5.0 Cr</option>
+                          <option value="100000000">Up to ₹ 10.0 Cr</option>
+                          <option value="150000000">Up to ₹ 15.0 Cr</option>
+                          <option value="250000000">Up to ₹ 25.0 Cr+</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                      <label class="form-label d-none d-lg-block invisible">&nbsp;</label>
+                      <button type="submit" class="btn btn-primary w-100 search-btn">
+                        <i class="bi bi-search"></i> Search Homes
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Floating Stats / Visual Column -->
+          <div class="col-lg-4 d-none d-lg-block hero-visual-col animate-on-load" data-delay="3">
+            <div class="hero-floating-card card-top">
+              <div class="d-flex align-items-center gap-3">
+                <div class="floating-icon"><i class="bi bi-star-fill text-warning"></i></div>
+                <div>
+                  <div class="d-flex align-items-center gap-1">
+                    <span class="hero-card-stat">4.9 / 5.0</span>
+                    <span class="text-warning ms-1" style="font-size: 0.85rem; letter-spacing: 1px;">★★★★★</span>
+                  </div>
+                  <p class="mb-0 hero-card-sub">850+ HNI Families Served</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-floating-card card-bottom">
+              <div class="d-flex align-items-center gap-3">
+                <div class="floating-icon"><i class="bi bi-shield-check"></i></div>
+                <div>
+                  <div class="hero-card-stat text-gradient-gold">₹ 1,200+ Cr</div>
+                  <p class="mb-0 hero-card-sub">Portfolio Transacted</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modern Animated Mouse Scroll Indicator -->
+      <a href="#properties" class="scroll-indicator-modern animate-on-load" data-delay="4" aria-label="Scroll to Properties section">
+        <div class="mouse-icon">
+          <div class="mouse-wheel"></div>
+        </div>
+        <i class="bi bi-chevron-down scroll-chevron"></i>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         COMPONENT: Property Grid / Exceptional Properties Listing
+         ============================================================ -->
+    <section id="properties" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center animate-on-scroll">
+          <span class="section-eyebrow">Handpicked Portfolio</span>
+          <h2 class="section-title">Exceptional Properties</h2>
+          <p class="section-desc">Explore iconic residences, sea-facing penthouses, and heritage private villas crafted for discerning homeowners.</p>
+        </div>
+
+        <!-- City Quick Filter Pills -->
+        <div class="city-filter-container animate-on-scroll">
+          <button type="button" class="city-filter-btn active" data-city="all">All India</button>
+          <button type="button" class="city-filter-btn" data-city="Mumbai">Mumbai</button>
+          <button type="button" class="city-filter-btn" data-city="Bengaluru">Bengaluru</button>
+          <button type="button" class="city-filter-btn" data-city="Delhi NCR">Delhi NCR</button>
+          <button type="button" class="city-filter-btn" data-city="Goa">Goa</button>
+          <button type="button" class="city-filter-btn" data-city="Hyderabad">Hyderabad</button>
+          <button type="button" class="city-filter-btn" data-city="Pune">Pune</button>
+        </div>
+
+        <!-- Filter result message (shown after search or filter) -->
+        <div class="text-center mb-4">
+          <div id="filterMessage" class="filter-message d-none"></div>
+        </div>
+
+        <div id="propertyGrid" class="row g-4">
+          <!-- Property cards dynamically injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         COMPONENT: Stats Section
+         ============================================================ -->
+    <section id="stats" class="stats-section section-padding">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-lg-3 animate-on-scroll">
+            <div class="stat-item">
+              <span class="stat-number" data-target="1200">0</span>
+              <span class="stat-suffix">Cr+</span>
+              <p class="stat-label">Properties Transacted (₹)</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 animate-on-scroll">
+            <div class="stat-item">
+              <span class="stat-number" data-target="15">0</span>
+              <span class="stat-suffix">+</span>
+              <p class="stat-label">Years of Luxury Advisory</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 animate-on-scroll">
+            <div class="stat-item">
+              <span class="stat-number" data-target="99">0</span>
+              <span class="stat-suffix">%</span>
+              <p class="stat-label">Client Trust Rate</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 animate-on-scroll">
+            <div class="stat-item">
+              <span class="stat-number" data-target="50">0</span>
+              <span class="stat-suffix">+</span>
+              <p class="stat-label">Private Wealth Partners</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         COMPONENT: Testimonials
+         ============================================================ -->
+    <section id="testimonials" class="section-padding bg-light-custom">
+      <div class="container">
+        <div class="section-header text-center animate-on-scroll">
+          <span class="section-eyebrow">Client Endorsements</span>
+          <h2 class="section-title">Words From Discerning Homeowners</h2>
+          <p class="section-desc">Experience why India's business leaders, tech founders, and celebrities choose EstateFlow.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 animate-on-scroll">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="testimonial-text">"Acquiring our sea-facing penthouse in Worli was entirely frictionless. EstateFlow's discreet private wealth team handled legal due diligence and documentation flawlessly."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">RS</div>
+                <div>
+                  <strong>Rajesh & Sunita Sharma</strong>
+                  <span>Worli Sea Face, Mumbai</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 animate-on-scroll">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="testimonial-text">"The curated villa portfolio in North Goa is unmatched. We closed on a heritage pool villa in Assagao in record time with full title transparency."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">AD</div>
+                <div>
+                  <strong>Ananya Deshmukh</strong>
+                  <span>Assagao, Goa</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 animate-on-scroll">
+            <div class="testimonial-card">
+              <div class="testimonial-stars">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="testimonial-text">"Outstanding professionalism on Golf Course Road, Gurgaon. Every single property showed bespoke luxury architecture without unnecessary fluff."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">VS</div>
+                <div>
+                  <strong>Vikram Singhania</strong>
+                  <span>DLF Phase 5, Gurgaon</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         COMPONENT: Contact / Private Advisory Section
+         ============================================================ -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="row align-items-stretch g-4 g-lg-5">
+          <div class="col-lg-5 animate-on-scroll">
+            <div class="contact-info-card">
+              <span class="section-eyebrow text-accent">Private Advisory</span>
+              <h2 class="section-title text-white mb-3">Begin Your Luxury Property Journey</h2>
+              <p class="text-white-50 mb-4">Connect directly with our senior property specialists for confidential asset evaluation, bespoke portfolio tours, or private acquisitions.</p>
+              
+              <ul class="contact-info-list">
+                <li>
+                  <i class="bi bi-telephone-fill"></i>
+                  <div>
+                    <strong>Direct Hotline:</strong><br>
+                    <span>+91 99999 88888</span> / <span>+91 (022) 6789 0123</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-envelope-fill"></i>
+                  <div>
+                    <strong>VIP Desk:</strong><br>
+                    <span>contact@estateflow.in</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-geo-alt-fill"></i>
+                  <div>
+                    <strong>Headquarters:</strong><br>
+                    <span>Level 18, One BKC, G Block, Bandra Kurla Complex, Mumbai, MH 400051</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-shield-check"></i>
+                  <div>
+                    <strong>RERA Compliance:</strong><br>
+                    <span>MahaRERA: A51900028914 | DTCP Verified</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7 animate-on-scroll">
+            <form id="contactForm" class="contact-form">
+              <h4 class="mb-3 fw-bold">Request Private Consultation</h4>
+              <p class="text-muted fs-8 mb-4">Please share your preferences. Our private client advisor will reach out within 2 hours.</p>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="contactName" class="form-label">Full Name *</label>
+                  <input type="text" class="form-control" id="contactName" required placeholder="e.g. Rahul Kapoor">
+                </div>
+                <div class="col-md-6">
+                  <label for="contactEmail" class="form-label">Email Address *</label>
+                  <input type="email" class="form-control" id="contactEmail" required placeholder="rahul@domain.com">
+                </div>
+                <div class="col-md-6">
+                  <label for="contactPhone" class="form-label">Phone / WhatsApp Number</label>
+                  <input type="tel" class="form-control" id="contactPhone" placeholder="+91 99999 88888">
+                </div>
+                <div class="col-md-6">
+                  <label for="contactCity" class="form-label">Target City</label>
+                  <select class="form-select" id="contactCity">
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Bengaluru">Bengaluru</option>
+                    <option value="Delhi NCR">Delhi NCR</option>
+                    <option value="Goa">Goa</option>
+                    <option value="Hyderabad">Hyderabad</option>
+                    <option value="Pune">Pune</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="contactInterest" class="form-label">Interest Type</label>
+                  <select class="form-select" id="contactInterest">
+                    <option value="buy">Acquiring Luxury Property (Buy)</option>
+                    <option value="invest">High-Yield Commercial / Real Estate Investment</option>
+                    <option value="sell">Exclusive Property Listing (Sell)</option>
+                    <option value="rent">Ultra-Luxury Lease (Rent)</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="contactMessage" class="form-label">Property Requirements & Message *</label>
+                  <textarea class="form-control" id="contactMessage" rows="3" required placeholder="Share your budget range, preferred locations, and BHK requirements..."></textarea>
+                </div>
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn btn-primary btn-lg w-100 py-3">
+                    <i class="bi bi-send-fill me-2"></i> Submit Confidential Inquiry
+                  </button>
+                </div>
+              </div>
+              <div id="formFeedback" class="form-feedback mt-3 d-none"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       COMPONENT: Footer
+       ============================================================ -->
+  <footer id="footer" class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="footer-brand" href="#hero">
+            <span class="brand-mark"><i class="bi bi-building"></i></span>
+            <span class="brand-text-wrap">
+              <span class="brand-text">EstateFlow</span>
+              <span class="brand-subtext">India Luxury</span>
+            </span>
+          </a>
+          <p class="footer-desc">Curating India's most prestigious architectural landmarks and ultra-luxury residences with complete transparency and discreet professionalism.</p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5 class="footer-heading">Locations</h5>
+          <ul class="footer-links">
+            <li><a href="#properties">Mumbai (MMR)</a></li>
+            <li><a href="#properties">Bengaluru</a></li>
+            <li><a href="#properties">Delhi NCR</a></li>
+            <li><a href="#properties">North & South Goa</a></li>
+            <li><a href="#properties">Hyderabad</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5 class="footer-heading">Services</h5>
+          <ul class="footer-links">
+            <li><a href="#contact">Private Penthouse Acquisitions</a></li>
+            <li><a href="#contact">Heritage Villa Advisory</a></li>
+            <li><a href="#contact">Commercial Asset Management</a></li>
+            <li><a href="#contact">HNI Wealth Structuring</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5 class="footer-heading">Mumbai Office</h5>
+          <ul class="footer-contact">
+            <li><i class="bi bi-telephone text-accent"></i> +91 99999 88888</li>
+            <li><i class="bi bi-envelope text-accent"></i> contact@estateflow.in</li>
+            <li><i class="bi bi-geo-alt text-accent"></i> Level 18, One BKC, Bandra Kurla Complex, Mumbai 400051</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 EstateFlow India Real Estate Private Limited. All rights reserved. Registered with MahaRERA & State Authorities.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Property Detail Modal -->
+  <div class="modal fade" id="propertyModal" tabindex="-1" aria-labelledby="propertyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <h5 class="modal-title fw-bold" id="propertyModalLabel">Property Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="propertyModalBody">
+          <!-- Populated by JS -->
+        </div>
+        <div class="modal-footer border-0 pt-0">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Quick WhatsApp Button -->
+  <a href="https://wa.me/919999988888?text=Hello%20EstateFlow%20India,%20I%20would%20like%20to%20inquire%20about%20luxury%20properties." target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" aria-label="Chat on WhatsApp">
+    <div class="floating-whatsapp-pulse"></div>
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/properties-data.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/form-handling.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
